@@ -1,4 +1,4 @@
-# I solve problems with data.
+# i'm chasing my dream.
 
 <img src="./assets/neofetch-color-v3.png" alt="Neofetch style profile widget for Hibra999" width="100%" />
 
