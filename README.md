@@ -1,7 +1,5 @@
 # i'm chasing my dream.
 
-<img src="./assets/neofetch-color-v3.png" alt="Neofetch style profile widget for Hibra999" width="100%" />
-
 Automation specialist building practical data systems: cleaning messy sources, automating manual work,
 forecasting temporal behavior, and turning analysis into tools people can use.
 
