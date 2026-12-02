@@ -12,9 +12,6 @@ forecasting temporal behavior, and turning analysis into tools people can use.
 | Automation | Python scripts, workflow automation, repetitive-process reduction |
 | Audit data | anomaly checks, public-audit apps, statistical summaries |
 
-<p align="center">
-  <img src="./assets/toolbox.svg" alt="Toolbox: Python, SQL, R, Power BI, SAP, Access, Flask, FastAPI, Docker" width="100%" />
-</p>
 
 ## Stack
 
